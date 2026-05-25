@@ -18,5 +18,25 @@ QUESTIONS = [
     {
         "id": "q5",
         "text": "Question 5. What is a lambda function in Python? Please speak your answer.",
+    },
+    {
+        "id": "q6",
+        "text": "Question 6. What is the difference between append and extend in Python lists? Please speak your answer.",
+    },
+    {
+        "id": "q7",
+        "text": "Question 7. What is a Python decorator? Please speak your answer.",
+    },
+    {
+        "id": "q8",
+        "text": "Question 8. What is the difference between is and equals equals operator in Python? Please speak your answer.",
+    },
+    {
+        "id": "q9",
+        "text": "Question 9. What is list comprehension in Python? Please speak your answer.",
+    },
+    {
+        "id": "q10",
+        "text": "Question 10. What is the difference between a shallow copy and a deep copy in Python? Please speak your answer.",
     }
 ]
