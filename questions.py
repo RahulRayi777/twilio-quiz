@@ -39,4 +39,9 @@ QUESTIONS = [
         "id": "q10",
         "text": "Question 10. What is the difference between a shallow copy and a deep copy in Python? Please speak your answer.",
     }
+    {"id": "q11", "text": "Question 11. What is exception handling in Python? Please speak your answer."},
+    {"id": "q12", "text": "Question 12. What is the difference between a module and a package? Please speak your answer."},
+    {"id": "q13", "text": "Question 13. What is a generator in Python? Please speak your answer."},
+    {"id": "q14", "text": "Question 14. What is the difference between deep copy and shallow copy? Please speak your answer."},
+    {"id": "q15", "text": "Question 15. What is multithreading in Python? Please speak your answer."},
 ]
