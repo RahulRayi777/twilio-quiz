@@ -14,4 +14,9 @@ QUESTIONS = [
     {"id": "q13", "text": "Question 13. What is a generator in Python? Please speak your answer."},
     {"id": "q14", "text": "Question 14. What is the difference between deep copy and shallow copy? Please speak your answer."},
     {"id": "q15", "text": "Question 15. What is multithreading in Python? Please speak your answer."},
+    {"id": "q16", "text": "Question 16. What is the difference between == and is in Python? Please speak your answer."},
+    {"id": "q17", "text": "Question 17. What are Python libraries and why are they used? Please speak your answer."},
+    {"id": "q18", "text": "Question 18. What is the use of the __init__ method in Python? Please speak your answer."},
+    {"id": "q19", "text": "Question 19. What is list comprehension in Python? Please speak your answer."},
+    {"id": "q20", "text": "Question 20. What is the difference between remove(), pop(), and del in Python? Please speak your answer."}
 ]
